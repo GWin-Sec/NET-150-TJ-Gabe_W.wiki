@@ -20,8 +20,7 @@ Network Scales (Smallest to Largest)
 > * Simple
 > * Used less cable
 * Cons:
-> * Break in cable…
-> * Whole network is down
+> * If there is a cable break the whole network is down
 
 ***
 ### Ring Topology
