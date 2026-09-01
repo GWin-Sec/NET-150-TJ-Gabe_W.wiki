@@ -1,4 +1,4 @@
-(Smallest to Largest)
+Network Scales (Smallest to Largest)
 * Nanoscale
 * Near-field (NFC)
 * Body (BAN)
