@@ -1,3 +1,4 @@
+(Smallest to Largest)
 * Nanoscale
 * Near-field (NFC)
 * Body (BAN)
@@ -9,8 +10,8 @@
 * Regional (RAN)
 * Wide (WAN)
 
-(Smallest to Largest)
 
+***
 
 Bus Topology
 * Common in original Ethernet networks that used coaxial cable
