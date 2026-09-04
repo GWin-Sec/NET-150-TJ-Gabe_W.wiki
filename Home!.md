@@ -6,5 +6,6 @@
 
 ### Binary Conversion Chart
 <img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/188787fb-d464-44a8-9241-3f390f030f63" />
+
 * If number is even: ends in a 0
 * If number is odd: ends in a 1
