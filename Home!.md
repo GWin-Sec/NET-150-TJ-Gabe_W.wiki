@@ -3,3 +3,6 @@
 
 ### OSI Model
 <img width="299" height="380" alt="image" src="https://github.com/user-attachments/assets/7c3fe15f-6706-4fdf-b254-7f6bf0f16741" />
+
+### Binary Conversion Chart
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/188787fb-d464-44a8-9241-3f390f030f63" />
