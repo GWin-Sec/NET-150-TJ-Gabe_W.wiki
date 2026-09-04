@@ -26,3 +26,10 @@
 * 129.170.0.0/16 means addresses can be assigned from 129.170.0.1 through 129.170.255.254
 * You get less assignable IP addresses the higher your subnet mask number is
 
+### Wireshark Network Analysis
+* Popular network traffic capturing tool
+* Captures all traffic to and from local host
+* Will parse packet “headers” and display the info in an organized way
+* Can filter results to show specific sessions, protocols, hosts etc.
+<img width="717" height="403" alt="image" src="https://github.com/user-attachments/assets/9271d7d8-32c1-4f9b-86bc-a911e0a2b91b" />
+
