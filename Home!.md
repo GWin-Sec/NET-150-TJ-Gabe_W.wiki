@@ -9,3 +9,6 @@
 
 * If number is even: ends in a 0
 * If number is odd: ends in a 1
+
+### Subnet Mask Chart
+<img width="492" height="356" alt="image" src="https://github.com/user-attachments/assets/fe8e2e34-eb60-4a20-a3e0-93bfe6b32ff7" />
