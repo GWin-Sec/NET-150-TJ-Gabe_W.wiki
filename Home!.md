@@ -11,3 +11,7 @@
 
 ### Subnet Mask Chart
 <img width="492" height="356" alt="image" src="https://github.com/user-attachments/assets/fe8e2e34-eb60-4a20-a3e0-93bfe6b32ff7" />
+
+
+### VLSM Table
+<img width="874" height="528" alt="image" src="https://github.com/user-attachments/assets/88cf5874-eb7a-481b-b91e-183e6aaf9579" />
