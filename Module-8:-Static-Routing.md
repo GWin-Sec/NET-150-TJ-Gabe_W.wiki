@@ -20,3 +20,4 @@
 * Direct Connection automatically adds it to the table
 * Static means net admins can type them into the router config. (does not scale well)
 * Dynamic uses protocols so that routers can send table info to their neighbors. 
+* DIRECT in a routing table means it is directly connected to the destination
