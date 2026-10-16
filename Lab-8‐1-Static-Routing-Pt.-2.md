@@ -10,4 +10,5 @@
 * If certain about routing proficiency, there may be a typo in settings up the addresses on the end devices. 
 
 ### Reflection
-* To static route an edge router, start with the destination network address, then the subnet, and then the next hop from the router. 
+* To static route an edge router, you configure the ip route through either a WebUI or through the CLI.
+
