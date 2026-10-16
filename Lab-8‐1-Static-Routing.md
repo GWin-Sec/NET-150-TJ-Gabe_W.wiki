@@ -3,7 +3,8 @@
 
 
 ### Useful Commands
-* IP route show (Cisco CLI)
+* Show ip route (cisco CLI)
+
 
 
 ### Issues (N/A)
