@@ -21,6 +21,7 @@ Network Scales (Smallest to Largest)
 > * Used less cable
 * Cons:
 > * If there is a cable break the whole network is down
+* 10BASE2 - BNC connectors went up to 185 meters
 
 ***
 ### Ring Topology
