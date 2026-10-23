@@ -49,3 +49,25 @@
 ### OSPF
 * Most popular IGP
 
+## DHCP
+* DHCP automatically configures the network config. info when you connect to a network
+* A DHCP SERVER runs a service to assign and track IP addresses
+* Host sends out a broadcast asking for a DHCP server to assign them an IP address
+* IP assignments only last for a certain amount of time (a lease), and clients must renew the IP address if they want to keep using it
+### DORA
+* DORA (Discover Offer Request Acknowledge) is the name of the process to receive an IP config from a DHCP server
+* Discover: Client tries to find a DHCP server
+* Offer: IP lease is offered from the server to the client
+* Request: Client requests to use the IP lease sent by server
+* Acknowledgement: Server sends acknowledgement to client that lease has been accepted
+### Issues with DO
+* If it was only Discover and Offer:
+* Multiple DHCP servers could send multiple offers to a client
+* Attackers could spoof lots of DHCP requests
+### DHCP Leases
+* Length is configured by network admins, and vary in length depending on usage
+* Could be minutes so that server doesn't continue to hold leases after client has left the network
+* Lab systems could be hours or days to reduce broadcast traffic and potential address changes on clients
+* Rebinding: If the client doesn't hear from the original server, it will broadcast another request to check if another server will let it use the same IP
+* If it hears no response to that, it will run through DORA again for a new IP
+
