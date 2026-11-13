@@ -48,6 +48,9 @@
 * More advanced route-selection metrics
 ### OSPF
 * Most popular IGP
+* Link-State Routing Protocol
+* Uses LINK COST (usually bandwidth related) to dictate shortest path
+* Builds a Link-State Database
 
 ## DHCP
 * DHCP automatically configures the network config. info when you connect to a network
