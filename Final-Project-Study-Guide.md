@@ -112,5 +112,4 @@
 * Compare two given objects to check for variance
 
 ### Move the Problem
-* Swap components to see if that fixes it
-
+* Swap components to see if that fixes it 
